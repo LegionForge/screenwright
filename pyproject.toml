@@ -47,7 +47,7 @@ screenwright-mcp = "screenwright.mcp_server:main"
 # installs without issue. Revisit each bound deliberately when it needs
 # raising, rather than letting a future major version resolve silently.
 anthropic = ["anthropic>=2.20.0,<3.0.0"]
-openai = ["openai>=3.68.0,<4.0.0"]
+openai = ["openai>=3.74.1,<4.0.0"]
 ollama = ["ollama>=0.6.5"]
 vision = ["screenwright[anthropic,openai,ollama]"]
 dev = ["ruff>=0.17.7", "pytest>=9.2.0", "pytest-asyncio>=1.5.0", "screenwright[vision]"]
